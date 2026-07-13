@@ -17,7 +17,8 @@ use concise English UI copy in the hero and natural Russian copy in the content 
 - Feature all public repositories, with stronger emphasis on **TSLab-Indicators** and
   **TrendTeamWork**
 - Include the supplied TrendTeam logo with light/dark theme support
-- Include the approved graphite-pencil portrait as a separate profile visual
+- Use the approved graphite-pencil portrait as the GitHub avatar only; do not repeat it
+  inside the README
 
 ## Hero banner
 
@@ -43,7 +44,7 @@ enough for repeated viewing. Respect GitHub's SVG rendering limitations.
 ## Full README structure
 
 1. Theme-aware hero banner
-2. Pencil portrait and bilingual introduction
+2. Full-width bilingual introduction without a repeated portrait
 3. Current focus and TrendTeam links/logo
 4. Public projects, emphasizing TSLab-Indicators and TrendTeamWork
 5. Compact tool badges

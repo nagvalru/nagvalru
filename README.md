@@ -6,26 +6,16 @@
 
 <br>
 
-<table>
-  <tr>
-    <td width="30%" align="center" valign="top">
-      <img src="assets/alexey-pencil.jpg" width="240" alt="Pencil portrait of Alexey">
-    </td>
-    <td width="70%" valign="top">
-      <h2>Привет, я Alexey 👋</h2>
-      <p>
-        Занимаюсь <strong>алгоритмическим трейдингом</strong> и поддерживаю пользователей
-        платформы <strong>TSLab</strong>. Создаю торговые решения для разных рынков,
-        исследую возможности AI и помогаю превращать идеи трейдеров в работающие алгоритмы.
-      </p>
-      <p>
-        <em>Algorithmic trader, TSLab specialist and AI enthusiast building practical
-        trading automation for global markets.</em>
-      </p>
-      <p>🌍 Человек мира &nbsp;·&nbsp; 🎓 Высшее техническое образование</p>
-    </td>
-  </tr>
-</table>
+## Привет, я Alexey 👋
+
+Занимаюсь **алгоритмическим трейдингом** и поддерживаю пользователей платформы
+**TSLab**. Создаю торговые решения для разных рынков, исследую возможности AI и
+помогаю превращать идеи трейдеров в работающие алгоритмы.
+
+*Algorithmic trader, TSLab specialist and AI enthusiast building practical trading
+automation for global markets.*
+
+🌍 Человек мира &nbsp;·&nbsp; 🎓 Высшее техническое образование
 
 ## Сейчас в фокусе
 
