@@ -25,13 +25,11 @@ automation for global markets.*
       <h3>AI × Algorithmic Trading</h3>
       <p>
         Исследую, как AI может ускорить разработку, проверку и сопровождение
-        торговых систем. Развиваю инструменты и знания для клуба трейдеров
-        <strong>TrendTeam</strong>.
+        торговых систем. На сайте клуба трейдеров <strong>TrendTeam</strong>
+        можно изучать TSLab и анализировать сделки торговых агентов.
       </p>
       <p>
-        <a href="https://trendteam.pro"><strong>trendteam.pro →</strong></a>
-        &nbsp;&nbsp;·&nbsp;&nbsp;
-        <a href="https://trend-team.ru"><strong>trend-team.ru →</strong></a>
+        <a href="https://trend-team.ru/"><strong>trend-team.ru →</strong></a>
       </p>
     </td>
     <td width="35%" align="center" valign="middle">
@@ -48,7 +46,7 @@ automation for global markets.*
 
 | Проект | Что внутри |
 |:--|:--|
-| **[TSLab-Indicators](https://github.com/nagvalru/TSLab-Indicators)** ⭐ | Обработчики и индикаторы для TSLab на C#, созданные с участием AI. |
+| **[TSLab-Indicators](https://github.com/nagvalru/TSLab-Indicators)** ⭐ | Бесплатные обработчики и индикаторы для TSLab на C#, созданные с участием AI.<br>💜 [Поддержать проект](https://trend-team.ru/pricing?focus=pro) — подписка Pro за 200 ₽ в месяц. |
 | **[TrendTeamWork](https://github.com/nagvalru/TrendTeamWork)** ⭐ | Инструменты и материалы для совместной работы команды TrendTeam. |
 | [Strategy-Flow](https://github.com/nagvalru/Strategy-Flow) | Системный процесс проектирования, проверки и улучшения торговых стратегий. |
 | [Design-Flow](https://github.com/nagvalru/Design-Flow) | Практический процесс создания и развития цифровых продуктов. |

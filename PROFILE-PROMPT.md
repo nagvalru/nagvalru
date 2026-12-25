@@ -13,7 +13,10 @@ use concise English UI copy in the hero and natural Russian copy in the content 
 - Current focus: **AI × Algorithmic Trading** and the **TrendTeam Traders Club**
 - Skills: **TSLab, C#, Python, AI, algorithmic trading, exchange automation**
 - Contact: **Telegram @nagvalru** only; do not publish an email address
-- Websites: **https://trendteam.pro** and **https://trend-team.ru**
+- Website: **https://trend-team.ru/**
+- In the TSLab-Indicators row, link to **https://trend-team.ru/pricing?focus=pro**
+  as an optional way to support the site and indicator development. Make it clear
+  that the indicators are free to use and that Pro is a monthly subscription.
 - Feature all public repositories, with stronger emphasis on **TSLab-Indicators** and
   **TrendTeamWork**
 - Include the supplied TrendTeam logo with light/dark theme support
@@ -45,7 +48,7 @@ enough for repeated viewing. Respect GitHub's SVG rendering limitations.
 
 1. Theme-aware hero banner
 2. Full-width bilingual introduction without a repeated portrait
-3. Current focus and TrendTeam links/logo
+3. Current focus, TrendTeam website and logo
 4. Public projects, emphasizing TSLab-Indicators and TrendTeamWork
 5. Compact tool badges
 6. Telegram contact and a minimal closing line
