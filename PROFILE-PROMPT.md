@@ -14,9 +14,10 @@ use concise English UI copy in the hero and natural Russian copy in the content 
 - Skills: **TSLab, C#, Python, AI, algorithmic trading, exchange automation**
 - Contact: **Telegram @nagvalru** only; do not publish an email address
 - Website: **https://trend-team.ru/**
-- In the TSLab-Indicators row, link to **https://trend-team.ru/pricing?focus=pro**
-  as an optional way to support the site and indicator development. Make it clear
-  that the indicators are free to use and that Pro is a monthly subscription.
+- In the TSLab-Indicators row, say that the indicators are free. Use the custom
+  URL from `.github/FUNDING.yml` for “Поблагодарить автора”, a one-time SBP
+  payment of the reader's choice. Keep the monthly Pro subscription at
+  **https://trend-team.ru/pricing?focus=pro** on a separate line.
 - Feature all public repositories, with stronger emphasis on **TSLab-Indicators** and
   **TrendTeamWork**
 - Include the supplied TrendTeam logo with light/dark theme support

@@ -46,7 +46,7 @@ automation for global markets.*
 
 | Проект | Что внутри |
 |:--|:--|
-| **[TSLab-Indicators](https://github.com/nagvalru/TSLab-Indicators)** ⭐ | Бесплатные обработчики и индикаторы для TSLab на C#, созданные с участием AI.<br>💜 [Поддержать проект](https://trend-team.ru/pricing?focus=pro) — подписка Pro за 200 ₽ в месяц. |
+| **[TSLab-Indicators](https://github.com/nagvalru/TSLab-Indicators)** ⭐ | Бесплатные обработчики и индикаторы для TSLab на C#, созданные с участием AI.<br>💜 **[Поблагодарить автора](https://qr.nspk.ru/AS2A0024APNUQRTD8GMAC12MED4H9J7E)** — разовый платёж через СБП. Сумму выбираете вы.<br>[Подписка Pro на trend-team.ru](https://trend-team.ru/pricing?focus=pro) — 200 ₽ в месяц. |
 | **[TrendTeamWork](https://github.com/nagvalru/TrendTeamWork)** ⭐ | Инструменты и материалы для совместной работы команды TrendTeam. |
 | [Strategy-Flow](https://github.com/nagvalru/Strategy-Flow) | Системный процесс проектирования, проверки и улучшения торговых стратегий. |
 | [Design-Flow](https://github.com/nagvalru/Design-Flow) | Практический процесс создания и развития цифровых продуктов. |
